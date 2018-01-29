@@ -1,1 +1,1 @@
-Welcome to the AutoLxc wiki!
+Ceci est le wiki de notre projet AutoLXC
