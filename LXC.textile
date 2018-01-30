@@ -4,7 +4,7 @@ Tuto :
 Installation:
 
 <code>aptitude install lxc</code>
-_Attention mot de passe root fourni à ce moment !_
+_Attention mot de passe root fourni lors du create !_
 <code>lxc-create -n monContainer -t debian -- -r jessie</code>
 <code>lxc-start -n monContainer</code>
 
