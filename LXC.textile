@@ -25,8 +25,7 @@ Installation de LXD Debian 9 Stretch
 
 Puis, redémarrer l'ordi
 
-Lancer la commande 
-<code>lxd init</code>
+Lancer la commande  <code>lxd init</code>
 
 Si ceci ne marche pas, c'est que normalment on doit ajouter notre utilisateur au groupe lxd avec la commande suivante 
 
@@ -34,8 +33,7 @@ Si ceci ne marche pas, c'est que normalment on doit ajouter notre utilisateur au
 
 Ensuite, se déconnecter de la compte utilisateur ou tout simplement redémarrer la machine.
 
-Relancer la commande
-<code>lxd init</code>
+Relancer la commande <code>lxd init</code>
 
 On doit répondre certaines questions, la plus importante je crois c'est celle de la partie réseau, on doit mettre YES.
 
@@ -44,6 +42,9 @@ Avec ca, on a bien installé LXD. Après pour créer les conteneurs :
 <code>lxc list</code> Affiche les conteneurs locaux
 <code>lxc image list images:</code> Affiche a liste d'images disponibles à télécharger
 <code>lxc launch image:debian/jessie autolxc</code> Crée un conteneur appellé autolxc avec l'image Debian Jessie
+<code>lxc stop conteneur</code> Arreter un conteneur
+<code>lxc start conteneur</code> Démarrer un conteneur
+<code>lxc exec conteneur -- 'bash'</code> Se connecter au conteneur
 
 
 
