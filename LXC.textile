@@ -2,7 +2,7 @@ LXC (linuxcontainers.org) est un logiciel de création d’environnement neutre 
 
 Tuto : 
 Installation:
-<pre><code>aptitude install lxc</code></pre>
+<code>aptitude install lxc</code>
 Attention mot de passe root fourni à ce moment !
 <pre><code>lxc-create -n monContainer -t debian -- -r jessie</code></pre>
 <pre><code>lxc-start -n monContainer</code></pre>
