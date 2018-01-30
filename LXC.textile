@@ -38,7 +38,7 @@ _Si ca marche toujours pas, passer en root !_
 
 On doit répondre certaines questions, la plus importante je crois c'est celle de la partie réseau, on doit mettre YES.
 
-Si après cette étape, vous avez une erreur genre : _[...] dnsmasq: failed to create listening socket for 10.214.x.x: Address already in use_ c'est, très probablement, parce que vous avez le service bind9 (ou similaire) en exécution, il suffit de les arreter (ou changer les ports) si on les utilise pas et avec ceci ca devrait marcher bien.
+Si après cette étape, vous avez une erreur genre : _[...] dnsmasq: failed to create listening socket for 10.214.x.x: Address already in use_ c'est, très probablement, parce que vous avez le service bind9 (ou similaire) en exécution, il suffit de les arreter (ou changer les ports) si on les utilise pas et ca devrait alors marcher bien.
 
 
 
