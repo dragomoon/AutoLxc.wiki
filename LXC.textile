@@ -41,7 +41,7 @@ Avec ca, on a bien installé LXD. Après pour créer les conteneurs :
 
 <code>lxc list</code> Affiche les conteneurs locaux
 <code>lxc image list images:</code> Affiche a liste d'images disponibles à télécharger
-<code>lxc launch image:debian/jessie autolxc</code> Crée un conteneur appellé autolxc avec l'image Debian Jessie
+<code>lxc launch images:debian/jessie autolxc</code> Crée un conteneur appellé autolxc avec l'image Debian Jessie
 <code>lxc stop conteneur</code> Arreter un conteneur
 <code>lxc start conteneur</code> Démarrer un conteneur
 <code>lxc exec conteneur -- 'bash'</code> Se connecter au conteneur
