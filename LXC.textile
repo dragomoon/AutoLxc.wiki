@@ -4,16 +4,16 @@ Tuto :
 Installation:
 
 <code>aptitude install lxc</code>
-Attention mot de passe root fourni à ce moment !
-<pre><code>lxc-create -n monContainer -t debian -- -r jessie</code></pre>
-<pre><code>lxc-start -n monContainer</code></pre>
+_Attention mot de passe root fourni à ce moment !_
+<code>lxc-create -n monContainer -t debian -- -r jessie</code>
+<code>lxc-start -n monContainer</code>
 
 Lanch:
-<pre><code>lxc-attach -n my-container</code></pre>
+<code>lxc-attach -n my-container</code>
 
 Stop:
-<pre><code>lxc-stop -n my-container</code></pre>
+<code>lxc-stop -n my-container</code>
 
 Destroy:
-<pre><code>lxc-destroy -n my-container</code></pre>
+<code>lxc-destroy -n my-container</code>
 
