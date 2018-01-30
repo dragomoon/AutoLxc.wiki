@@ -34,10 +34,10 @@ Si ceci ne marche pas, c'est que normalment on doit ajouter notre utilisateur au
 Ensuite, se déconnecter de la compte utilisateur ou tout simplement redémarrer la machine.
 
 Relancer la commande <code>lxd init</code>
-
+_Si ca marche toujours pas, passer en root !_
 On doit répondre certaines questions, la plus importante je crois c'est celle de la partie réseau, on doit mettre YES.
 
-Avec ca, on a bien installé LXD. Après pour créer les conteneurs : 
+Avec ca, on a bien installé LXD. Après, des commandes utiles :  
 
 <code>lxc list</code> Affiche les conteneurs locaux
 <code>lxc image list images:</code> Affiche a liste d'images disponibles à télécharger
