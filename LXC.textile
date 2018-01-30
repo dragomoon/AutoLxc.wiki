@@ -20,7 +20,7 @@ Destroy:
 
 Installation de LXD Debian 9 Stretch
 
-<code>apt install snap</code>
+<code>apt install snapd</code>
 <code>snap install lxd</code>
 
 Puis, redémarrer l'ordi
